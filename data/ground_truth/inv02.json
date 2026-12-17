@@ -1,0 +1,64 @@
+{
+  "document_type": "invoice",
+  "vendor": {
+    "name": "Atelier Verrier SARL",
+    "tax_id": "FR40 392 874 561",
+    "address": "27 rue des Tanneurs, 69002 Lyon, France"
+  },
+  "customer_name": "Iberia Retail S.A.",
+  "invoice_number": "RE-2026-0793",
+  "issue_date": "2026-05-01",
+  "due_date": "2026-06-30",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Verre soufflé - carafe",
+      "quantity": 5.0,
+      "unit_price": 38.0,
+      "amount": 190.0
+    },
+    {
+      "description": "Vitrail sur mesure",
+      "quantity": 1.0,
+      "unit_price": 420.0,
+      "amount": 420.0
+    },
+    {
+      "description": "Restauration de vitre",
+      "quantity": 2.0,
+      "unit_price": 160.0,
+      "amount": 320.0
+    },
+    {
+      "description": "Cadre en laiton",
+      "quantity": 2.0,
+      "unit_price": 54.5,
+      "amount": 109.0
+    }
+  ],
+  "subtotal": 1039.0,
+  "tax_lines": [
+    {
+      "label": "TVA 20%",
+      "rate": 20.0,
+      "amount": 187.02
+    }
+  ],
+  "discounts": [
+    {
+      "label": "Remise 10%",
+      "amount": 103.9
+    }
+  ],
+  "total": 1122.12,
+  "payment_terms": "Paiement à 60 jours net",
+  "iban": "FR76 3000 6000 0112 3456 7890 189",
+  "_meta": {
+    "file": "inv02.pdf",
+    "template": "A",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1
+  }
+}

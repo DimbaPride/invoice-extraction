@@ -1,0 +1,59 @@
+{
+  "document_type": "receipt",
+  "vendor": {
+    "name": "Cafeteria Grão Dourado ME",
+    "tax_id": "CNPJ 23.871.904/0001-60",
+    "address": "Av. Paulista, 1280, Loja 4, São Paulo - SP, 01310-100, Brazil"
+  },
+  "customer_name": null,
+  "invoice_number": "919878",
+  "issue_date": "2026-09-17",
+  "due_date": null,
+  "currency": "BRL",
+  "line_items": [
+    {
+      "description": "Espresso",
+      "quantity": 2.0,
+      "unit_price": 7.0,
+      "amount": 14.0
+    },
+    {
+      "description": "Cappuccino",
+      "quantity": 2.0,
+      "unit_price": 12.5,
+      "amount": 25.0
+    },
+    {
+      "description": "Pão de queijo (porção)",
+      "quantity": 4.0,
+      "unit_price": 14.0,
+      "amount": 56.0
+    },
+    {
+      "description": "Bolo de fubá",
+      "quantity": 2.0,
+      "unit_price": 11.0,
+      "amount": 22.0
+    }
+  ],
+  "subtotal": 117.0,
+  "tax_lines": [
+    {
+      "label": "ISS 5%",
+      "rate": 5.0,
+      "amount": 5.85
+    }
+  ],
+  "discounts": [],
+  "total": 122.85,
+  "payment_terms": "Pago no cartão",
+  "iban": null,
+  "_meta": {
+    "file": "rec10.pdf",
+    "template": "C",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1
+  }
+}

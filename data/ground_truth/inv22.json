@@ -1,0 +1,59 @@
+{
+  "document_type": "invoice",
+  "vendor": {
+    "name": "Harbourside Print Works Ltd",
+    "tax_id": "GB 913 2057 48",
+    "address": "Unit 6, Quayside Park, Bristol BS1 6QH, United Kingdom"
+  },
+  "customer_name": "Oakley Estates plc",
+  "invoice_number": "SI9625",
+  "issue_date": "2026-06-05",
+  "due_date": "2026-07-20",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Business cards (500)",
+      "quantity": 1.0,
+      "unit_price": 42.0,
+      "amount": 42.0
+    },
+    {
+      "description": "A2 posters (pack of 10)",
+      "quantity": 1.0,
+      "unit_price": 96.0,
+      "amount": 96.0
+    },
+    {
+      "description": "Flyers A5 (1000)",
+      "quantity": 5.0,
+      "unit_price": 78.0,
+      "amount": 390.0
+    },
+    {
+      "description": "Roll-up banner",
+      "quantity": 10.0,
+      "unit_price": 64.0,
+      "amount": 640.0
+    }
+  ],
+  "subtotal": 1168.0,
+  "tax_lines": [
+    {
+      "label": "VAT 20%",
+      "rate": 20.0,
+      "amount": 233.6
+    }
+  ],
+  "discounts": [],
+  "total": 1401.6,
+  "payment_terms": "Net 45",
+  "iban": "GB82 WEST 1234 5698 7654 33",
+  "_meta": {
+    "file": "inv22.pdf",
+    "template": "D",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": "iban",
+    "pages": 1
+  }
+}

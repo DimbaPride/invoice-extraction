@@ -1,0 +1,65 @@
+{
+  "document_type": "receipt",
+  "vendor": {
+    "name": "Padaria Doce Vida Ltda",
+    "tax_id": "CNPJ 12.345.678/0001-95",
+    "address": "Rua das Palmeiras, 455, Curitiba - PR, 80010-020, Brazil"
+  },
+  "customer_name": null,
+  "invoice_number": "748028",
+  "issue_date": "2026-01-31",
+  "due_date": null,
+  "currency": "BRL",
+  "line_items": [
+    {
+      "description": "Pão francês (kg)",
+      "quantity": 4.0,
+      "unit_price": 17.9,
+      "amount": 71.6
+    },
+    {
+      "description": "Bolo de cenoura",
+      "quantity": 4.0,
+      "unit_price": 38.0,
+      "amount": 152.0
+    },
+    {
+      "description": "Café coado 500ml",
+      "quantity": 2.0,
+      "unit_price": 6.5,
+      "amount": 13.0
+    },
+    {
+      "description": "Torta de limão (fatia)",
+      "quantity": 2.0,
+      "unit_price": 12.0,
+      "amount": 24.0
+    },
+    {
+      "description": "Croissant",
+      "quantity": 3.0,
+      "unit_price": 9.5,
+      "amount": 28.5
+    }
+  ],
+  "subtotal": 289.1,
+  "tax_lines": [
+    {
+      "label": "ICMS 12%",
+      "rate": 12.0,
+      "amount": 34.69
+    }
+  ],
+  "discounts": [],
+  "total": 323.79,
+  "payment_terms": "Pago no cartão",
+  "iban": null,
+  "_meta": {
+    "file": "rec09.pdf",
+    "template": "C",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1
+  }
+}

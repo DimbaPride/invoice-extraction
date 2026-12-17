@@ -1,0 +1,53 @@
+{
+  "document_type": "invoice",
+  "vendor": {
+    "name": "Mendes & Rocha Consultoria Ltda",
+    "tax_id": "CNPJ 07.529.318/0001-44",
+    "address": "Rua XV de Novembro, 90, sala 12, Florianópolis - SC, 88010-400, Brazil"
+  },
+  "customer_name": "Comercial Andrade Ltda",
+  "invoice_number": "INV-2026-3856",
+  "issue_date": "2026-04-21",
+  "due_date": "2026-06-20",
+  "currency": "BRL",
+  "line_items": [
+    {
+      "description": "Consultoria tributária (hora)",
+      "quantity": 5.0,
+      "unit_price": 280.0,
+      "amount": 1400.0
+    },
+    {
+      "description": "Elaboração de contrato",
+      "quantity": 8.0,
+      "unit_price": 1500.0,
+      "amount": 12000.0
+    },
+    {
+      "description": "Parecer jurídico",
+      "quantity": 8.0,
+      "unit_price": 2200.0,
+      "amount": 17600.0
+    }
+  ],
+  "subtotal": 31000.0,
+  "tax_lines": [
+    {
+      "label": "ISS 5%",
+      "rate": 5.0,
+      "amount": 1550.0
+    }
+  ],
+  "discounts": [],
+  "total": 32550.0,
+  "payment_terms": "Pagamento em 60 dias",
+  "iban": null,
+  "_meta": {
+    "file": "inv19.pdf",
+    "template": "A",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1
+  }
+}

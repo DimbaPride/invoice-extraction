@@ -1,0 +1,14 @@
+[project]
+name = "invoicex"
+version = "0.1.0"
+description = "Invoice / receipt extraction pipeline: text layer or vision LLM -> validated structured data -> CSV/XLSX/Sheets"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.5", "pdfplumber>=0.11", "pypdf>=4", "pymupdf>=1.24", "pillow>=10", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.40"]
+sheets = ["gspread>=6"]
+dev = ["pytest>=8", "reportlab>=4", "numpy>=1.26"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

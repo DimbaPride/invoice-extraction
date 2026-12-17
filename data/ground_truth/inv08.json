@@ -1,0 +1,70 @@
+{
+  "document_type": "invoice",
+  "vendor": {
+    "name": "Pinecrest Design Studio Inc.",
+    "tax_id": "EIN 47-1830956",
+    "address": "88 Alder Way, Portland, OR 97205, USA"
+  },
+  "customer_name": "Acme Robotics Inc.",
+  "invoice_number": "INV-20374",
+  "issue_date": "2026-02-26",
+  "due_date": "2026-03-28",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Brand identity package",
+      "quantity": 1.0,
+      "unit_price": 2400.0,
+      "amount": 2400.0
+    },
+    {
+      "description": "Website redesign - sprint",
+      "quantity": 2.0,
+      "unit_price": 1850.0,
+      "amount": 3700.0
+    },
+    {
+      "description": "Icon set (48 icons)",
+      "quantity": 2.0,
+      "unit_price": 360.0,
+      "amount": 720.0
+    },
+    {
+      "description": "Art direction (hourly)",
+      "quantity": 2.0,
+      "unit_price": 95.0,
+      "amount": 190.0
+    },
+    {
+      "description": "Stock photography licence",
+      "quantity": 5.0,
+      "unit_price": 120.0,
+      "amount": 600.0
+    }
+  ],
+  "subtotal": 7610.0,
+  "tax_lines": [
+    {
+      "label": "Sales tax 7%",
+      "rate": 7.0,
+      "amount": 452.8
+    }
+  ],
+  "discounts": [
+    {
+      "label": "Discount 15%",
+      "amount": 1141.5
+    }
+  ],
+  "total": 6921.3,
+  "payment_terms": "Net 30",
+  "iban": null,
+  "_meta": {
+    "file": "inv08.pdf",
+    "template": "B",
+    "scan": "pdfimg",
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1
+  }
+}

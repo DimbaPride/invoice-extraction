@@ -1,0 +1,217 @@
+[
+  {
+    "file": "inv01.pdf",
+    "template": "A",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv01"
+  },
+  {
+    "file": "inv02.pdf",
+    "template": "A",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv02"
+  },
+  {
+    "file": "inv02_resend_copy.pdf",
+    "template": "A",
+    "scan": null,
+    "duplicate_of": "inv02.pdf",
+    "pages": 1,
+    "id": "inv02_dup"
+  },
+  {
+    "file": "inv03.png",
+    "template": "A",
+    "scan": "png",
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv03"
+  },
+  {
+    "file": "inv04.pdf",
+    "template": "A",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 2,
+    "id": "inv04"
+  },
+  {
+    "file": "inv05.pdf",
+    "template": "B",
+    "scan": "pdfimg",
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv05"
+  },
+  {
+    "file": "inv06.pdf",
+    "template": "B",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv06"
+  },
+  {
+    "file": "inv07.pdf",
+    "template": "B",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv07"
+  },
+  {
+    "file": "inv08.pdf",
+    "template": "B",
+    "scan": "pdfimg",
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv08"
+  },
+  {
+    "file": "rec09.pdf",
+    "template": "C",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "rec09"
+  },
+  {
+    "file": "rec10.pdf",
+    "template": "C",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "rec10"
+  },
+  {
+    "file": "rec11.png",
+    "template": "C",
+    "scan": "png",
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "rec11"
+  },
+  {
+    "file": "rec12.pdf",
+    "template": "C",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "rec12"
+  },
+  {
+    "file": "inv13.pdf",
+    "template": "D",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv13"
+  },
+  {
+    "file": "inv14.pdf",
+    "template": "D",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv14"
+  },
+  {
+    "file": "inv15.png",
+    "template": "D",
+    "scan": "png",
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv15"
+  },
+  {
+    "file": "inv16.pdf",
+    "template": "D",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv16"
+  },
+  {
+    "file": "inv17.pdf",
+    "template": "A",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv17"
+  },
+  {
+    "file": "rec18.jpg",
+    "template": "HAND",
+    "scan": "hand",
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "rec18"
+  },
+  {
+    "file": "inv19.pdf",
+    "template": "A",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv19"
+  },
+  {
+    "file": "inv20.pdf",
+    "template": "B",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1,
+    "id": "inv20"
+  },
+  {
+    "file": "inv21.pdf",
+    "template": "A",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": "total",
+    "pages": 1,
+    "id": "inv21"
+  },
+  {
+    "file": "inv22.pdf",
+    "template": "D",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": "iban",
+    "pages": 1,
+    "id": "inv22"
+  },
+  {
+    "file": "inv23.pdf",
+    "template": "B",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": "line",
+    "pages": 1,
+    "id": "inv23"
+  }
+]

@@ -1,0 +1,5 @@
+﻿file,status,vendor_name,invoice_number,total,currency,reasons
+inv02_resend_copy.pdf,duplicate,Atelier Verrier SARL,RE-2026-0793,1122.12,EUR,same vendor + invoice number as inv02.pdf
+inv21.pdf,review,Brauhaus Lindner GmbH,RE-2026-4039,355.7,EUR,"total_math: subtotal 290.50 - discounts 0.00 + tax 55.20 = 345.70, but total is 355.70 | low confidence on total (0.50)"
+inv22.pdf,review,Harbourside Print Works Ltd,SI9625,1401.6,GBP,iban_checksum: IBAN 'GB82 WEST 1234 5698 7654 33' fails the mod-97 checksum (misread digit?)
+inv23.pdf,review,Granite Peak Hardware Co.,INV-47415,1720.09,USD,"line_math: line item 2 ('Hex bolt M10 (box 100)'): quantity 10.0 x unit_price 18.75 = 187.50, but amount is 192.50 | low confidence on line_items (0.60)"

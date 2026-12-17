@@ -1,0 +1,130 @@
+{
+  "file": "inv20.pdf",
+  "status": "approved",
+  "duplicate_of": null,
+  "review_reasons": [],
+  "issues": [],
+  "extraction": {
+    "document_type": "invoice",
+    "vendor": {
+      "name": "Brauhaus Lindner GmbH",
+      "tax_id": "DE318204775",
+      "address": "Hafenstraße 14, 20457 Hamburg"
+    },
+    "customer_name": "Kessler Maschinenbau AG",
+    "invoice_number": "INV-28826",
+    "issue_date": "2026-01-09",
+    "due_date": "2026-02-23",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Pils Fass 30L",
+        "quantity": 3.0,
+        "unit_price": 74.5,
+        "amount": 223.5
+      },
+      {
+        "description": "Weizenbier Kasten 20x0.5L",
+        "quantity": 1.0,
+        "unit_price": 21.9,
+        "amount": 21.9
+      },
+      {
+        "description": "Brezel-Mix 1kg",
+        "quantity": 1.0,
+        "unit_price": 8.4,
+        "amount": 8.4
+      },
+      {
+        "description": "Bierdeckel (500 Stk.)",
+        "quantity": 8.0,
+        "unit_price": 12.0,
+        "amount": 96.0
+      }
+    ],
+    "subtotal": 349.8,
+    "tax_lines": [
+      {
+        "label": "MwSt. 7%",
+        "rate": 7.0,
+        "amount": 24.49
+      }
+    ],
+    "discounts": [],
+    "total": 374.29,
+    "payment_terms": "Zahlbar innerhalb von 45 Tagen netto",
+    "iban": "DE44 5001 0517 5407 3249 31",
+    "field_meta": {
+      "document_type": {
+        "confidence": 0.99,
+        "page": 1
+      },
+      "vendor.name": {
+        "confidence": 0.97,
+        "page": 1
+      },
+      "vendor.tax_id": {
+        "confidence": 0.98,
+        "page": 1
+      },
+      "vendor.address": {
+        "confidence": 0.96,
+        "page": 1
+      },
+      "invoice_number": {
+        "confidence": 0.98,
+        "page": 1
+      },
+      "issue_date": {
+        "confidence": 0.97,
+        "page": 1
+      },
+      "due_date": {
+        "confidence": 0.96,
+        "page": 1
+      },
+      "currency": {
+        "confidence": 0.98,
+        "page": 1
+      },
+      "line_items": {
+        "confidence": 0.95,
+        "page": 1
+      },
+      "subtotal": {
+        "confidence": 0.97,
+        "page": 1
+      },
+      "tax_lines": {
+        "confidence": 0.95,
+        "page": 1
+      },
+      "discounts": {
+        "confidence": 0.9,
+        "page": 1
+      },
+      "total": {
+        "confidence": 0.97,
+        "page": 1
+      },
+      "payment_terms": {
+        "confidence": 0.96,
+        "page": 1
+      },
+      "iban": {
+        "confidence": 0.95,
+        "page": 1
+      }
+    }
+  },
+  "meta": {
+    "input_mode": "text",
+    "pages": 1,
+    "llm_calls": 1,
+    "retried": false,
+    "latency_s": 6.75,
+    "cost_usd_reported_by_backend": 0.0206,
+    "model": "claude-opus-5-5",
+    "error": null
+  }
+}

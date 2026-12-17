@@ -1,0 +1,148 @@
+﻿file,invoice_number,vendor_name,line_no,description,quantity,unit_price,amount,currency
+inv01.pdf,RE-2026-5587,Brauhaus Lindner GmbH,1,Pils Fass 30L,1.0,74.5,74.5,EUR
+inv01.pdf,RE-2026-5587,Brauhaus Lindner GmbH,2,Weizenbier Kasten 20x0.5L,3.0,21.9,65.7,EUR
+inv01.pdf,RE-2026-5587,Brauhaus Lindner GmbH,3,Brezel-Mix 1kg,1.0,8.4,8.4,EUR
+inv01.pdf,RE-2026-5587,Brauhaus Lindner GmbH,4,Bierdeckel (500 Stk.),10.0,12.0,120.0,EUR
+inv01.pdf,RE-2026-5587,Brauhaus Lindner GmbH,5,Lieferpauschale,1.0,15.0,15.0,EUR
+inv02.pdf,RE-2026-0793,Atelier Verrier SARL,1,Verre soufflé - carafe,5.0,38.0,190.0,EUR
+inv02.pdf,RE-2026-0793,Atelier Verrier SARL,2,Vitrail sur mesure,1.0,420.0,420.0,EUR
+inv02.pdf,RE-2026-0793,Atelier Verrier SARL,3,Restauration de vitre,2.0,160.0,320.0,EUR
+inv02.pdf,RE-2026-0793,Atelier Verrier SARL,4,Cadre en laiton,2.0,54.5,109.0,EUR
+inv03.png,RE-2026-9489,Suministros Olivares S.L.,1,Aceite de oliva virgen extra 5L,1.0,32.8,32.8,EUR
+inv03.png,RE-2026-9489,Suministros Olivares S.L.,2,Pack vinagre balsámico,1.0,14.25,14.25,EUR
+inv03.png,RE-2026-9489,Suministros Olivares S.L.,3,Caja de conservas,8.0,46.0,368.0,EUR
+inv03.png,RE-2026-9489,Suministros Olivares S.L.,4,Jamón ibérico pieza,2.0,189.0,378.0,EUR
+inv03.png,RE-2026-9489,Suministros Olivares S.L.,5,Envío refrigerado,5.0,22.0,110.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,1,Pallet transport Rotterdam-Berlin,9.0,340.0,3060.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,2,Customs clearance,8.0,95.0,760.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,3,Warehouse storage / week,5.0,48.0,240.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,4,Pallet wrap & labelling,7.0,6.5,45.5,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,5,Last-mile delivery,7.0,28.0,196.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,6,Fuel surcharge,3.0,17.5,52.5,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,7,Pallet transport Rotterdam-Berlin #2,11.0,340.0,3740.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,8,Customs clearance #2,11.0,95.0,1045.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,9,Warehouse storage / week #2,7.0,48.0,336.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,10,Pallet wrap & labelling #2,2.0,6.5,13.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,11,Last-mile delivery #2,8.0,28.0,224.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,12,Fuel surcharge #2,9.0,17.5,157.5,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,13,Pallet transport Rotterdam-Berlin #3,3.0,340.0,1020.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,14,Customs clearance #3,7.0,95.0,665.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,15,Warehouse storage / week #3,3.0,48.0,144.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,16,Pallet wrap & labelling #3,1.0,6.5,6.5,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,17,Last-mile delivery #3,11.0,28.0,308.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,18,Fuel surcharge #3,11.0,17.5,192.5,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,19,Pallet transport Rotterdam-Berlin #4,4.0,340.0,1360.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,20,Customs clearance #4,5.0,95.0,475.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,21,Warehouse storage / week #4,1.0,48.0,48.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,22,Pallet wrap & labelling #4,6.0,6.5,39.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,23,Last-mile delivery #4,6.0,28.0,168.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,24,Fuel surcharge #4,3.0,17.5,52.5,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,25,Pallet transport Rotterdam-Berlin #5,2.0,340.0,680.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,26,Customs clearance #5,2.0,95.0,190.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,27,Warehouse storage / week #5,6.0,48.0,288.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,28,Pallet wrap & labelling #5,4.0,6.5,26.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,29,Last-mile delivery #5,9.0,28.0,252.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,30,Fuel surcharge #5,1.0,17.5,17.5,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,31,Pallet transport Rotterdam-Berlin #6,10.0,340.0,3400.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,32,Customs clearance #6,7.0,95.0,665.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,33,Warehouse storage / week #6,6.0,48.0,288.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,34,Pallet wrap & labelling #6,10.0,6.5,65.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,35,Last-mile delivery #6,1.0,28.0,28.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,36,Fuel surcharge #6,1.0,17.5,17.5,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,37,Pallet transport Rotterdam-Berlin #7,9.0,340.0,3060.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,38,Customs clearance #7,9.0,95.0,855.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,39,Warehouse storage / week #7,12.0,48.0,576.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,40,Pallet wrap & labelling #7,8.0,6.5,52.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,41,Last-mile delivery #7,2.0,28.0,56.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,42,Fuel surcharge #7,7.0,17.5,122.5,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,43,Pallet transport Rotterdam-Berlin #8,6.0,340.0,2040.0,EUR
+inv04.pdf,F-2026-8954,Tulpen Logistics B.V.,44,Customs clearance #8,9.0,95.0,855.0,EUR
+inv05.pdf,INV-82838,Northwind Cloud Services LLC,1,Cloud compute (vCPU-hours),7523.0,0.045,338.54,USD
+inv05.pdf,INV-82838,Northwind Cloud Services LLC,2,Managed Postgres instance,1.0,129.0,129.0,USD
+inv05.pdf,INV-82838,Northwind Cloud Services LLC,3,Object storage (GB-month),6934.0,0.023,159.48,USD
+inv05.pdf,INV-82838,Northwind Cloud Services LLC,4,Premium support plan,2.0,499.0,998.0,USD
+inv05.pdf,INV-82838,Northwind Cloud Services LLC,5,Load balancer,5.0,18.0,90.0,USD
+inv05.pdf,INV-82838,Northwind Cloud Services LLC,6,Data egress (GB),2107.0,0.09,189.63,USD
+inv06.pdf,INV-27741,Pinecrest Design Studio Inc.,1,Brand identity package,1.0,2400.0,2400.0,USD
+inv06.pdf,INV-27741,Pinecrest Design Studio Inc.,2,Website redesign - sprint,3.0,1850.0,5550.0,USD
+inv06.pdf,INV-27741,Pinecrest Design Studio Inc.,3,Icon set (48 icons),5.0,360.0,1800.0,USD
+inv06.pdf,INV-27741,Pinecrest Design Studio Inc.,4,Art direction (hourly),1.5,95.0,142.5,USD
+inv07.pdf,INV-74902,Granite Peak Hardware Co.,1,Cordless drill 20V,5.0,129.0,645.0,USD
+inv07.pdf,INV-74902,Granite Peak Hardware Co.,2,Hex bolt M10 (box 100),1.0,18.75,18.75,USD
+inv07.pdf,INV-74902,Granite Peak Hardware Co.,3,Safety goggles,8.0,7.5,60.0,USD
+inv07.pdf,INV-74902,Granite Peak Hardware Co.,4,Concrete anchor kit,10.0,24.0,240.0,USD
+inv07.pdf,INV-74902,Granite Peak Hardware Co.,5,Work gloves (pair),1.0,11.25,11.25,USD
+inv07.pdf,INV-74902,Granite Peak Hardware Co.,6,Extension cord 25ft,5.0,21.0,105.0,USD
+inv08.pdf,INV-20374,Pinecrest Design Studio Inc.,1,Brand identity package,1.0,2400.0,2400.0,USD
+inv08.pdf,INV-20374,Pinecrest Design Studio Inc.,2,Website redesign - sprint,2.0,1850.0,3700.0,USD
+inv08.pdf,INV-20374,Pinecrest Design Studio Inc.,3,Icon set (48 icons),2.0,360.0,720.0,USD
+inv08.pdf,INV-20374,Pinecrest Design Studio Inc.,4,Art direction (hourly),2.0,95.0,190.0,USD
+inv08.pdf,INV-20374,Pinecrest Design Studio Inc.,5,Stock photography licence,5.0,120.0,600.0,USD
+inv13.pdf,SI30185,Fenwick & Hale Ltd,1,Contract drafting (hourly),1.5,210.0,315.0,GBP
+inv13.pdf,SI30185,Fenwick & Hale Ltd,2,Company filing fee,8.0,85.0,680.0,GBP
+inv13.pdf,SI30185,Fenwick & Hale Ltd,3,Due diligence review,1.0,1450.0,1450.0,GBP
+inv13.pdf,SI30185,Fenwick & Hale Ltd,4,Courier and disbursements,2.0,32.0,64.0,GBP
+inv13.pdf,SI30185,Fenwick & Hale Ltd,5,Trademark search,1.0,195.0,195.0,GBP
+inv14.pdf,SI1818,Harbourside Print Works Ltd,1,Business cards (500) (20%),5.0,42.0,210.0,GBP
+inv14.pdf,SI1818,Harbourside Print Works Ltd,2,A2 posters (pack of 10) (5%),3.0,96.0,288.0,GBP
+inv14.pdf,SI1818,Harbourside Print Works Ltd,3,Flyers A5 (1000) (20%),8.0,78.0,624.0,GBP
+inv14.pdf,SI1818,Harbourside Print Works Ltd,4,Roll-up banner (5%),8.0,64.0,512.0,GBP
+inv14.pdf,SI1818,Harbourside Print Works Ltd,5,Design setup fee (20%),5.0,45.0,225.0,GBP
+inv14.pdf,SI1818,Harbourside Print Works Ltd,6,Delivery (5%),3.0,9.5,28.5,GBP
+inv15.png,HPW20751,Marlowe Cloud Consulting LLP,1,Cloud migration workshop,5.0,1800.0,9000.0,GBP
+inv15.png,HPW20751,Marlowe Cloud Consulting LLP,2,DevOps consulting (day),1.0,750.0,750.0,GBP
+inv15.png,HPW20751,Marlowe Cloud Consulting LLP,3,Security audit,8.0,3200.0,25600.0,GBP
+inv15.png,HPW20751,Marlowe Cloud Consulting LLP,4,Monitoring setup,3.0,640.0,1920.0,GBP
+inv16.pdf,HPW3222,Northwind Cloud Services LLC,1,Cloud compute (vCPU-hours),4027.0,0.045,181.22,USD
+inv16.pdf,HPW3222,Northwind Cloud Services LLC,2,Managed Postgres instance,2.0,129.0,258.0,USD
+inv16.pdf,HPW3222,Northwind Cloud Services LLC,3,Object storage (GB-month),2290.0,0.023,52.67,USD
+inv16.pdf,HPW3222,Northwind Cloud Services LLC,4,Premium support plan,3.0,499.0,1497.0,USD
+inv16.pdf,HPW3222,Northwind Cloud Services LLC,5,Load balancer,2.0,18.0,36.0,USD
+inv17.pdf,RE-2026-7175,Marlowe Cloud Consulting LLP,1,Cloud migration workshop,1.0,1800.0,1800.0,GBP
+inv17.pdf,RE-2026-7175,Marlowe Cloud Consulting LLP,2,DevOps consulting (day),2.0,750.0,1500.0,GBP
+inv17.pdf,RE-2026-7175,Marlowe Cloud Consulting LLP,3,Security audit,1.0,3200.0,3200.0,GBP
+inv19.pdf,INV-2026-3856,Mendes & Rocha Consultoria Ltda,1,Consultoria tributária (hora),5.0,280.0,1400.0,BRL
+inv19.pdf,INV-2026-3856,Mendes & Rocha Consultoria Ltda,2,Elaboração de contrato,8.0,1500.0,12000.0,BRL
+inv19.pdf,INV-2026-3856,Mendes & Rocha Consultoria Ltda,3,Parecer jurídico,8.0,2200.0,17600.0,BRL
+inv20.pdf,INV-28826,Brauhaus Lindner GmbH,1,Pils Fass 30L,3.0,74.5,223.5,EUR
+inv20.pdf,INV-28826,Brauhaus Lindner GmbH,2,Weizenbier Kasten 20x0.5L,1.0,21.9,21.9,EUR
+inv20.pdf,INV-28826,Brauhaus Lindner GmbH,3,Brezel-Mix 1kg,1.0,8.4,8.4,EUR
+inv20.pdf,INV-28826,Brauhaus Lindner GmbH,4,Bierdeckel (500 Stk.),8.0,12.0,96.0,EUR
+inv21.pdf,RE-2026-4039,Brauhaus Lindner GmbH,1,Pils Fass 30L,1.0,74.5,74.5,EUR
+inv21.pdf,RE-2026-4039,Brauhaus Lindner GmbH,2,Weizenbier Kasten 20x0.5L,8.0,21.9,175.2,EUR
+inv21.pdf,RE-2026-4039,Brauhaus Lindner GmbH,3,Brezel-Mix 1kg,2.0,8.4,16.8,EUR
+inv21.pdf,RE-2026-4039,Brauhaus Lindner GmbH,4,Bierdeckel (500 Stk.),2.0,12.0,24.0,EUR
+inv22.pdf,SI9625,Harbourside Print Works Ltd,1,Business cards (500),1.0,42.0,42.0,GBP
+inv22.pdf,SI9625,Harbourside Print Works Ltd,2,A2 posters (pack of 10),1.0,96.0,96.0,GBP
+inv22.pdf,SI9625,Harbourside Print Works Ltd,3,Flyers A5 (1000),5.0,78.0,390.0,GBP
+inv22.pdf,SI9625,Harbourside Print Works Ltd,4,Roll-up banner,10.0,64.0,640.0,GBP
+inv23.pdf,INV-47415,Granite Peak Hardware Co.,1,Cordless drill 20V,10.0,129.0,1290.0,USD
+inv23.pdf,INV-47415,Granite Peak Hardware Co.,2,Hex bolt M10 (box 100),10.0,18.75,192.5,USD
+inv23.pdf,INV-47415,Granite Peak Hardware Co.,3,Safety goggles,8.0,7.5,60.0,USD
+inv23.pdf,INV-47415,Granite Peak Hardware Co.,4,Concrete anchor kit,1.0,24.0,24.0,USD
+inv23.pdf,INV-47415,Granite Peak Hardware Co.,5,Work gloves (pair),2.0,11.25,22.5,USD
+rec09.pdf,748028,PADARIA DOCE VIDA LTDA,1,Pão francês (kg),4.0,17.9,71.6,BRL
+rec09.pdf,748028,PADARIA DOCE VIDA LTDA,2,Bolo de cenoura,4.0,38.0,152.0,BRL
+rec09.pdf,748028,PADARIA DOCE VIDA LTDA,3,Café coado 500ml,2.0,6.5,13.0,BRL
+rec09.pdf,748028,PADARIA DOCE VIDA LTDA,4,Torta de limão (fatia),2.0,12.0,24.0,BRL
+rec09.pdf,748028,PADARIA DOCE VIDA LTDA,5,Croissant,3.0,9.5,28.5,BRL
+rec10.pdf,919878,CAFETERIA GRÃO DOURADO ME,1,Espresso,2.0,7.0,14.0,BRL
+rec10.pdf,919878,CAFETERIA GRÃO DOURADO ME,2,Cappuccino,2.0,12.5,25.0,BRL
+rec10.pdf,919878,CAFETERIA GRÃO DOURADO ME,3,Pão de queijo (porção),4.0,14.0,56.0,BRL
+rec10.pdf,919878,CAFETERIA GRÃO DOURADO ME,4,Bolo de fubá,2.0,11.0,22.0,BRL
+rec11.png,721830,CAFETERIA GRÃO DOURADO ME,1,Espresso,1.0,7.0,7.0,BRL
+rec11.png,721830,CAFETERIA GRÃO DOURADO ME,2,Cappuccino,3.0,12.5,37.5,BRL
+rec11.png,721830,CAFETERIA GRÃO DOURADO ME,3,Pão de queijo (porção),1.0,14.0,14.0,BRL
+rec11.png,721830,CAFETERIA GRÃO DOURADO ME,4,Bolo de fubá,3.0,11.0,33.0,BRL
+rec11.png,721830,CAFETERIA GRÃO DOURADO ME,5,Café em grãos 250g,1.0,39.9,39.9,BRL
+rec11.png,721830,CAFETERIA GRÃO DOURADO ME,6,Água mineral,1.0,4.5,4.5,BRL
+rec12.pdf,611483,CAFÉ RAMBLA DEL SOL,1,Café con leche,4.0,2.2,8.8,EUR
+rec12.pdf,611483,CAFÉ RAMBLA DEL SOL,2,Tostada con tomate,1.0,3.8,3.8,EUR
+rec12.pdf,611483,CAFÉ RAMBLA DEL SOL,3,Zumo de naranja,1.0,3.5,3.5,EUR
+rec12.pdf,611483,CAFÉ RAMBLA DEL SOL,4,Croissant,3.0,2.4,7.2,EUR
+rec12.pdf,611483,CAFÉ RAMBLA DEL SOL,5,Menú del día,4.0,13.5,54.0,EUR
+rec12.pdf,611483,CAFÉ RAMBLA DEL SOL,6,Cerveza caña,3.0,2.8,8.4,EUR
+rec18.jpg,0158,Bluebird Bakery,1,Sourdough loaf,1.0,8.5,8.5,USD
+rec18.jpg,0158,Bluebird Bakery,2,Blueberry muffin,1.0,3.75,3.75,USD
+rec18.jpg,0158,Bluebird Bakery,3,Drip coffee,3.0,2.9,8.7,USD
+rec18.jpg,0158,Bluebird Bakery,4,Almond croissant,2.0,4.5,9.0,USD

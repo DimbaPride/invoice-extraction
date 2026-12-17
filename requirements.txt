@@ -1,0 +1,13 @@
+pydantic>=2.5
+pdfplumber>=0.11
+pypdf>=4
+pymupdf>=1.24
+pillow>=10
+openpyxl>=3.1
+# optional backends / adapters
+anthropic>=0.40      # LLM_BACKEND=anthropic
+gspread>=6           # Google Sheets adapter
+# corpus generation + tests
+reportlab>=4
+numpy>=1.26
+pytest>=8

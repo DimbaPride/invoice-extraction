@@ -1,0 +1,65 @@
+{
+  "document_type": "invoice",
+  "vendor": {
+    "name": "Fenwick & Hale Ltd",
+    "tax_id": "GB 284 6619 03",
+    "address": "14 Clerkenwell Close, London EC1R 0AA, United Kingdom"
+  },
+  "customer_name": "Oakley Estates plc",
+  "invoice_number": "SI30185",
+  "issue_date": "2026-01-12",
+  "due_date": "2026-02-11",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Contract drafting (hourly)",
+      "quantity": 1.5,
+      "unit_price": 210.0,
+      "amount": 315.0
+    },
+    {
+      "description": "Company filing fee",
+      "quantity": 8.0,
+      "unit_price": 85.0,
+      "amount": 680.0
+    },
+    {
+      "description": "Due diligence review",
+      "quantity": 1.0,
+      "unit_price": 1450.0,
+      "amount": 1450.0
+    },
+    {
+      "description": "Courier and disbursements",
+      "quantity": 2.0,
+      "unit_price": 32.0,
+      "amount": 64.0
+    },
+    {
+      "description": "Trademark search",
+      "quantity": 1.0,
+      "unit_price": 195.0,
+      "amount": 195.0
+    }
+  ],
+  "subtotal": 2704.0,
+  "tax_lines": [
+    {
+      "label": "VAT 20%",
+      "rate": 20.0,
+      "amount": 540.8
+    }
+  ],
+  "discounts": [],
+  "total": 3244.8,
+  "payment_terms": "Net 30",
+  "iban": "GB29 NWBK 6016 1331 9268 19",
+  "_meta": {
+    "file": "inv13.pdf",
+    "template": "D",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1
+  }
+}

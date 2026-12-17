@@ -1,0 +1,65 @@
+{
+  "document_type": "invoice",
+  "vendor": {
+    "name": "Suministros Olivares S.L.",
+    "tax_id": "ESB84217395",
+    "address": "Calle Alcalá 112, 3º B, 28009 Madrid, Spain"
+  },
+  "customer_name": "Kessler Maschinenbau AG",
+  "invoice_number": "RE-2026-9489",
+  "issue_date": "2026-10-22",
+  "due_date": "2026-11-05",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Aceite de oliva virgen extra 5L",
+      "quantity": 1.0,
+      "unit_price": 32.8,
+      "amount": 32.8
+    },
+    {
+      "description": "Pack vinagre balsámico",
+      "quantity": 1.0,
+      "unit_price": 14.25,
+      "amount": 14.25
+    },
+    {
+      "description": "Caja de conservas",
+      "quantity": 8.0,
+      "unit_price": 46.0,
+      "amount": 368.0
+    },
+    {
+      "description": "Jamón ibérico pieza",
+      "quantity": 2.0,
+      "unit_price": 189.0,
+      "amount": 378.0
+    },
+    {
+      "description": "Envío refrigerado",
+      "quantity": 5.0,
+      "unit_price": 22.0,
+      "amount": 110.0
+    }
+  ],
+  "subtotal": 903.05,
+  "tax_lines": [
+    {
+      "label": "IVA 21%",
+      "rate": 21.0,
+      "amount": 189.64
+    }
+  ],
+  "discounts": [],
+  "total": 1092.69,
+  "payment_terms": "Pago a 14 días",
+  "iban": "ES91 2100 0418 4502 0005 1332",
+  "_meta": {
+    "file": "inv03.png",
+    "template": "A",
+    "scan": "png",
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1
+  }
+}

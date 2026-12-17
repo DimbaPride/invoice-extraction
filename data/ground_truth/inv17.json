@@ -1,0 +1,53 @@
+{
+  "document_type": "invoice",
+  "vendor": {
+    "name": "Marlowe Cloud Consulting LLP",
+    "tax_id": "GB 377 0418 26",
+    "address": "3rd Floor, 52 Deansgate, Manchester M3 2FF, United Kingdom"
+  },
+  "customer_name": "Thistle & Co Ltd",
+  "invoice_number": "RE-2026-7175",
+  "issue_date": "2026-08-03",
+  "due_date": "2026-09-02",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Cloud migration workshop",
+      "quantity": 1.0,
+      "unit_price": 1800.0,
+      "amount": 1800.0
+    },
+    {
+      "description": "DevOps consulting (day)",
+      "quantity": 2.0,
+      "unit_price": 750.0,
+      "amount": 1500.0
+    },
+    {
+      "description": "Security audit",
+      "quantity": 1.0,
+      "unit_price": 3200.0,
+      "amount": 3200.0
+    }
+  ],
+  "subtotal": 6500.0,
+  "tax_lines": [
+    {
+      "label": "VAT 20%",
+      "rate": 20.0,
+      "amount": 1300.0
+    }
+  ],
+  "discounts": [],
+  "total": 7800.0,
+  "payment_terms": "Net 30",
+  "iban": "GB77 BARC 2020 1530 0934 59",
+  "_meta": {
+    "file": "inv17.pdf",
+    "template": "A",
+    "scan": null,
+    "duplicate_of": null,
+    "expected_review": null,
+    "pages": 1
+  }
+}
